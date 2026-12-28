@@ -1,7 +1,7 @@
 > [!NOTE]
 > **Minimal Fork** of [`Lstions/dsh-web-password-auth`](https://github.com/Lstions/dsh-web-password-auth) (`v0.9.0`) maintained for [`erkanguven/deepseek-harness-docker`](https://github.com/erkanguven/deepseek-harness-docker).
 >
-> **Fork delta:** widens `engines.dsh` to `^0.3.0-alpha.1 || ^0.4.0-alpha.1` so `dsh plugin add` installs cleanly on DSH `0.4.0-rc.1+` (`v0.9.0-dsh0.3` preserves the untouched upstream commit). Install via `dsh plugin --profile web add github:erkanguven/dsh-web-password-auth`.
+> **Fork delta:** widens `engines.dsh` to `^0.3.0-alpha.1 || ^0.4.0-alpha.1` so `dsh plugin add` installs cleanly on DSH `0.4.0-rc.1+`. Install via `dsh plugin --profile web add github:erkanguven/dsh-web-password-auth`.
 
 # dsh-web-password-auth
 
